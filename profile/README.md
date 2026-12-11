@@ -13,7 +13,7 @@ Heute vertrauen **2+ Millionen Menschen** NATURTREU.
 - In Deutschland produziert
 - Hochwertige & vegane Inhaltsstoffe
 - Unabhängig laborgeprüft
-- Der Natur treu — möglichst kleiner CO₂-Fußabdruck
+- Der Natur treu
 
 ### Links
 
